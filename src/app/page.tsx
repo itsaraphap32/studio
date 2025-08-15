@@ -1,5 +1,5 @@
-import { getRecommendedCourses } from '@/app/actions';
-import { CourseCard } from '@/components/course-card';
+'use client';
+
 import { RecommendedCourses } from '@/components/recommended-courses';
 
 export default function Home() {
